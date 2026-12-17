@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>每日乐说 &middot; 播客节目页</title>
+<meta name="description" content="每日乐说播客节目页：每期用一首歌讲清一段音乐故事，已更新 2 期节目。">
+<style>
+  body { margin:0; padding:0; background:#FAF6EF; color:#2A2119;
+         font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;
+         min-height:100vh; }
+  body::before { content:''; position:fixed; inset:0; z-index:0;
+         background:radial-gradient(120% 80% at 85% 0%, rgba(184,134,59,0.10), transparent 58%),
+                    radial-gradient(90% 60% at 0% 100%, rgba(58,46,34,0.07), transparent 62%);
+         pointer-events:none; }
+  .wrap { max-width:640px; margin:0 auto; padding:56px 26px 64px; position:relative; z-index:1; }
+  .brand { font-size:11px; letter-spacing:4px; color:#9C8E7C; margin-bottom:22px; }
+  .ticket { display:inline-block; font-size:10px; letter-spacing:2px; color:#FAF6EF;
+            background:#3A2E22; padding:4px 10px; border-radius:3px; margin:0 0 22px; font-weight:700; }
+  h1 { font-size:32px; font-weight:900; margin:0 0 10px; letter-spacing:0.5px; line-height:1.24; }
+  .lead { font-size:14.5px; color:#54483C; line-height:2; margin:0 0 26px; }
+  .rule { height:1px; background:linear-gradient(90deg,#B8863B,transparent); margin:0 0 30px; }
+  .cta { display:block; text-decoration:none; border-radius:4px; padding:17px 20px;
+         margin-bottom:12px; text-align:center; font-size:16px; font-weight:700; }
+  .cta-main { background:#3A2E22; color:#FAF6EF; }
+  .cta-sub { background:#FFFFFF; color:#3A2E22; border:1px solid #E7E0D4; }
+  .cta-note { font-size:12px; color:#9C8E7C; margin:18px 0 34px; line-height:1.9; }
+  .h2 { font-size:12px; letter-spacing:3px; color:#9C8E7C; margin:0 0 16px; font-weight:700; }
+  ul.eps { list-style:none; margin:0 0 34px; padding:0; }
+  .ep { background:#FFFFFF; border:1px solid #E7E0D4; border-radius:5px;
+        padding:18px 18px 16px; margin-bottom:12px; }
+  .ep-no { font-size:10.5px; letter-spacing:2px; color:#B8863B; font-weight:700; margin-bottom:8px; }
+  .ep-title { font-size:17px; font-weight:900; margin:0 0 4px; line-height:1.45; color:#2A2119; }
+  .ep-artist { font-size:13px; color:#6B5B49; font-weight:700; margin-left:10px; letter-spacing:1px; }
+  .ep-sub { font-size:13px; color:#6B5B49; line-height:1.85; margin:0 0 10px; }
+  .ep-meta { display:flex; gap:14px; font-size:11.5px; color:#9C8E7C; margin-bottom:12px; }
+  .ep-dur { font-family:'Courier New',monospace; color:#54483C; font-weight:700; }
+  .ep-actions { display:flex; gap:10px; flex-wrap:wrap; }
+  .ep-play { font-size:13px; font-weight:700; color:#FFFFFF; background:#B8863B;
+            padding:7px 15px; border-radius:3px; text-decoration:none; }
+  .ep-link { font-size:13px; font-weight:700; color:#3A2E22; background:#FAF6EF;
+           border:1px solid #E7E0D4; padding:7px 15px; border-radius:3px; text-decoration:none; }
+  .stats { display:flex; gap:10px; margin:0 0 34px; }
+  .stat { flex:1; background:#FFFFFF; border:1px solid #E7E0D4; border-radius:4px;
+          padding:14px 8px; text-align:center; }
+  .stat b { display:block; font-size:17px; font-weight:900; color:#3A2E22;
+          font-family:'Courier New',monospace; margin-bottom:4px; }
+  .stat span { font-size:11px; color:#9C8E7C; }
+  .tip { font-size:12px; color:#54483C; line-height:1.95; margin:0 0 30px; }
+  .foot { margin-top:26px; font-size:11px; color:#9C8E7C; letter-spacing:1px; text-align:center;
+        border-top:1px solid #E7E0D4; padding-top:22px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">DAILY MUSIC &middot; 每日乐说</div>
+  <span class="ticket">PODCAST &middot; 已更新 2 期</span>
+  <h1>每日乐说播客</h1>
+  <p class="lead">每期用一首歌讲清一段音乐故事。从作词作曲的来路，到唱法配器的细节，
+  到它后来被反复传唱的理由——大约七分钟，把一首歌该有的交代说完。</p>
+
+  <a class="cta cta-main" href="https://www.ximalaya.com/album/134785216" target="_blank" rel="noopener">在喜马拉雅收听全部节目</a>
+  <a class="cta cta-sub" href="https://www.ximalaya.com/search/%E6%AF%8F%E6%97%A5%E4%B9%90%E8%AF%B4" target="_blank" rel="noopener">喜马拉雅搜索「每日乐说」</a>
+  <p class="cta-note">专辑《每日乐说｜日常生活｜现代｜轻松》 &middot; 已上线 2 期节目<br>
+  视频号搜「每日乐说」，可以看到这一期的画面。</p>
+
+  <div class="stats">
+    <div class="stat"><b>2</b><span>已更新节目</span></div>
+    <div class="stat"><b>7</b><span>平均时长(分)</span></div>
+    <div class="stat"><b>1</b><span>每天一首歌</span></div>
+  </div>
+
+  <div class="rule"></div>
+  <div class="h2">节目单</div>
+  <ul class="eps">
+    <li class="ep">
+      <div class="ep-no">第 1 期</div>
+      <div class="ep-main">
+        <h3 class="ep-title">这世界那么多人<span class="ep-artist">莫文蔚</span></h3>
+        <p class="ep-sub">世界很大，幸好有个我们</p>
+        <div class="ep-meta"><span class="ep-dur">7 分 15 秒</span><span class="ep-date">2026-12-17</span></div>
+      </div>
+      <div class="ep-actions">
+        <a class="ep-play" href="https://www.ximalaya.com/sound/1041872108" target="_blank" rel="noopener">收听 &rarr;</a>
+        <a class="ep-link" href="/daily-yueshuo/landing/zhe-shi-jie-na-me-duo-ren/" target="_blank" rel="noopener">本期文章 &rarr;</a>
+      </div>
+    </li>
+    <li class="ep">
+      <div class="ep-no">第 2 期</div>
+      <div class="ep-main">
+        <h3 class="ep-title">My Heart Will Go On<span class="ep-artist">Celine Dion</span></h3>
+        <p class="ep-sub">那句「我心永恒」，唱了整整二十九年</p>
+        <div class="ep-meta"><span class="ep-dur">6 分 59 秒</span><span class="ep-date">2026-12-17</span></div>
+      </div>
+      <div class="ep-actions">
+        <a class="ep-play" href="https://www.ximalaya.com/sound/1041878246" target="_blank" rel="noopener">收听 &rarr;</a>
+        <a class="ep-link" href="/daily-yueshuo/landing/my-heart-will-go-on/" target="_blank" rel="noopener">本期文章 &rarr;</a>
+      </div>
+    </li>
+  </ul>
+
+  <p class="tip">节目里的每一段结论都能对上一份公开的事实卡：发行年份、专辑归属、获奖记录，
+  都至少有两个独立来源交叉核对过。节目页会随每一期上新更新。</p>
+
+  <div class="foot">每日乐说 &middot; https://www.ximalaya.com/album/134785216</div>
+</div>
+</body>
+</html>
